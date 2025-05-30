@@ -1,4 +1,3 @@
-# Diversity analyses 
 
 The following diversity analyses were performed using public scripts of the EMBL computational web apps available [here](https://shiny-portal.embl.de/shinyapps/).
 
