@@ -1,4 +1,3 @@
-# Sequence processing
 
 The sequence processing analyses were performed following the DADA2 pipeline tutorial (version 1.16), available [here](https://benjjneb.github.io/dada2/tutorial.html).
 
